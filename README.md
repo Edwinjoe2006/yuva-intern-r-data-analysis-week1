@@ -1,6 +1,6 @@
 # Yuva Intern – Virtual R Data Analyst Internship
 
-Week 1: Data Cleaning and Preliminary Analysis with R
+# Week 1: Data Cleaning and Preliminary Analysis with R
 
 This repository contains my Week 1 project completed as part of the Virtual R Data Analyst Internship at Yuva Intern.
 
