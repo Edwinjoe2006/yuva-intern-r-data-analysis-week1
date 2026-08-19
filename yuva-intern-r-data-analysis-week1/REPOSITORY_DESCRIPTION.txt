@@ -1,0 +1,1 @@
+Week 1 R Data Analyst Internship project focused on data cleaning, preprocessing, outlier detection, normalization, categorical encoding, and preliminary exploratory analysis.
